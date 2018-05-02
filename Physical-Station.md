@@ -1,0 +1,1 @@
+The setup shown here is currently located in FB 125, although it will likely be moved during Summer 2018 to the new building. 
