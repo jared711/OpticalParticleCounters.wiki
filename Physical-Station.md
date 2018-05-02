@@ -24,6 +24,6 @@ The setup shown here is currently located in FB 125, although it will likely be 
 
 ![BoxInside](https://github.com/jared711/OpticalParticleCounters/blob/master/Pictures/BoxInside.JPG)
 
-![BoxOpen](https://github.com/jared711/OpticalParticleCounters/blob/master/Pictures/BoxOpen.JPG)
+![BoxClosed](https://github.com/jared711/OpticalParticleCounters/blob/master/Pictures/BoxClosed.JPG)
 
 ![TubeEntry](https://github.com/jared711/OpticalParticleCounters/blob/master/Pictures/TubeEntry.JPG)
