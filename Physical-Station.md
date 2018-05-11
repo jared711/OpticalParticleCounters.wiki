@@ -44,11 +44,6 @@ The tank is made of ploypropylene and contains the sensors and a usb hub. It can
 
 It is fitted with a HEPA filter on one side to take particulate matter from the exiting air. There are three openings around the corner from the HEPA filter that allow for cords to be fed into the tank. The top hole is sealed with a 3D printed lid, the center hole is sealed shut with caulking, and the bottom hole is sealed with a spongy material that can be removed to add more wires.
 
-![BoxClosed](https://github.com/jared711/OpticalParticleCounters/blob/master/Pictures/BoxClosed.JPG)
-
-***
-
 The rear side of the tank has two openings. Clean air flows into the tank through the lower opening while air with particulates flows in through the upper opening.
 
-![TubeEntry](https://github.com/jared711/OpticalParticleCounters/blob/master/Pictures/TubeEntry.JPG)
-
+![BoxClosed](https://github.com/jared711/OpticalParticleCounters/blob/master/Pictures/BoxClosed.JPG)
