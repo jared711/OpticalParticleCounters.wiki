@@ -49,6 +49,8 @@ Then run a script:
 
 You can replace `CHECK.py ` with any other script in the folder. These are `BOTH.py`, `OPC-N2.py`, `NOVA.py`, `SHINYEI.py`, and `STAGNANT.py`.
 
+To finish the experiment, use `ctrl + c`. The screen should output `Files written. To start new files, press 'y' then Enter, to quit, press only Enter`. Normally, the user just presses `Enter` so they can clean out the system and readjust the sensors.
+
 ### Script descriptions
 
 `CHECK.py ` runs both the Alphasense OPC-N2 and the NOVA SDS-011 sensors and prints their ouputs to the screen. It does not save any data to file.
@@ -64,6 +66,8 @@ You can replace `CHECK.py ` with any other script in the folder. These are `BOTH
 `SHINYEI.py` is currently under development. It will run the Shinyei PPD42NS dust sensor, print its output to the screen, and create a file in a new folder.
 
 ## Common Errors
+
+`Your firmware version could not be automatically detected. This is usually caused by bad wiring or a poor power supply. If niether of these are likely candidates, please open an issue on the GitHub repository at https://github.com/dhhagan/py-opc/issues/new` is an error leftover from the SPI interfacing code borrowed from dhhagan. It seems to occur when the OPC-N2 hasn't had enough time to warm up. Just run the script again and the error should disappear.
 
 `Error: Please close all open files in the DATA directory and try again` is caused by having a file from _OpticalParticleCounters/DATA/OPCData_ or _OpticalParticleCounters/DATA/NOVAData_ open when trying to run a script. Just close all open files and try again. If the problem persists, open the _OpticalParticleCounters/DATA/OPCData_ and _OpticalParticleCounters/DATA/NOVAData_ to check for any files that begin with `~` and delete them. Make sure to show hidden files with `ctrl + h` when doing this.
 
