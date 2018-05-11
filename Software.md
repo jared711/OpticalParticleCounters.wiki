@@ -52,16 +52,27 @@ You can replace `CHECK.py ` with any other script in the folder. These are `BOTH
 ### Script descriptions
 
 `CHECK.py ` runs both the Alphasense OPC-N2 and the NOVA SDS-011 sensors and prints their ouputs to the screen. It does not save any data to file.
-`BOTH.py` runs both the Alphasense OPC-N2 and the NOVA SDS-011 sensors, prints their ouputs to the screen, and creates new files in `OpticalParticleCounters/DATA/OPCData` and `OpticalParticleCounters/DATA/NOVAData`.
-`OPC-N2.py` runs only the Alphasense OPC-N2, prints its output to the screen, and creates a file in `OpticalParticleCounters/DATA/OPCData`.
-`NOVA.py` runs only the NOVA SDS-011, prints its output to the screen, and creates a file in `OpticalParticleCounters/DATA/NOVAData`.
+
+`BOTH.py` runs both the Alphasense OPC-N2 and the NOVA SDS-011 sensors, prints their ouputs to the screen, and creates new files in _OpticalParticleCounters/DATA/OPCData_ and _OpticalParticleCounters/DATA/NOVAData_.
+
+`OPC-N2.py` runs only the Alphasense OPC-N2, prints its output to the screen, and creates a file in _OpticalParticleCounters/DATA/OPCData_.
+
+`NOVA.py` runs only the NOVA SDS-011, prints its output to the screen, and creates a file in _OpticalParticleCounters/DATA/NOVAData_.
+
+`STAGNANT.py` runs only the Alphasense OPC-N2, prints its output to the screen, and creates a file in _OpticalParticleCounters/DATA/OPCData_. It turns the sensor on for 5 seconds (collecting 10 measurements) every 10 minutes over a 3 hour period.
+
 `SHINYEI.py` is currently under development. It will run the Shinyei PPD42NS dust sensor, print its output to the screen, and create a file in a new folder.
-`STAGNANT.py` Runs
 
 ## Common Errors
 
-## Editing Scripts
+`Error: Please close all open files in the DATA directory and try again` is caused by having a file from _OpticalParticleCounters/DATA/OPCData_ or _OpticalParticleCounters/DATA/NOVAData_ open when trying to run a script. Just close all open files and try again. If the problem persists, open the _OpticalParticleCounters/DATA/OPCData_ and _OpticalParticleCounters/DATA/NOVAData_ to check for any files that begin with `~` and delete them. Make sure to show hidden files with `ctrl + h` when doing this.
 
-# DATA folder
+# Folders
 
-# Pictures Folder
+## DATA Folder
+
+The _DATA_ folder is where all data from experiments are kept. There are three subfolders, _OPCData_, _NOVAData_, and _GoodData_. The first two are the default locations where data from the Alphasense OPC-N2 and the NOVA SDs-011 are written to file. When an experiment is finished successfully, the written files should be renamed with descriptive titles and moved to _GoodData_ by the user.
+
+## Pictures Folder
+
+The _Pictures_ folder contains the pictures of the physical setup that are used in this wiki.
