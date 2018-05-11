@@ -51,12 +51,12 @@ You can replace `CHECK.py ` with any other script in the folder. These are `BOTH
 
 ### Script descriptions
 
-`CHECK.py ` runs both the Alphasense OPC-N2 and the NOVA SDS-011 sensors and prints their ouputs to the screen. It does not save any data to file
-`BOTH.py` runs both the Alphasense OPC-N2 and the NOVA SDS-011 sensors, prints their ouputs to the screen, and creates new files in `OpticalParticleCounters/DATA/OPCData` and `OpticalParticleCounters/DATA/NOVAData`
-`OPC-N2.py`
-`NOVA.py`
-`SHINYEI.py`
-`STAGNANT.py`.
+`CHECK.py ` runs both the Alphasense OPC-N2 and the NOVA SDS-011 sensors and prints their ouputs to the screen. It does not save any data to file.
+`BOTH.py` runs both the Alphasense OPC-N2 and the NOVA SDS-011 sensors, prints their ouputs to the screen, and creates new files in `OpticalParticleCounters/DATA/OPCData` and `OpticalParticleCounters/DATA/NOVAData`.
+`OPC-N2.py` runs only the Alphasense OPC-N2, prints its output to the screen, and creates a file in `OpticalParticleCounters/DATA/OPCData`.
+`NOVA.py` runs only the NOVA SDS-011, prints its output to the screen, and creates a file in `OpticalParticleCounters/DATA/NOVAData`.
+`SHINYEI.py` is currently under development. It will run the Shinyei PPD42NS dust sensor, print its output to the screen, and create a file in a new folder.
+`STAGNANT.py` Runs
 
 ## Common Errors
 
